@@ -1,5 +1,5 @@
 [project]
 name = "db-seed-factory"
-version = "0.9.1"
+version = "0.9.2"
 description = "Deterministic relational test fixture generator for Postgres"
 requires-python = ">=3.11"
